@@ -1,4 +1,4 @@
 ---
-"title:": City Boy Style
+"title:": Fashion
 ---
 Trying to dress better.

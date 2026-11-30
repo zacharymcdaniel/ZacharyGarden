@@ -5,4 +5,4 @@ Welcome to my digital garden.
 
 - [[Books/index|Books]]
 - [[Film/index|Film]]
-- [[City Boy Style/index|City Boy Style]] 
+- [[Fashion/index|Fashion]] 
