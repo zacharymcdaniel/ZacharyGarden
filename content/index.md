@@ -3,6 +3,6 @@ title: Zachary's Garden
 ---
 Welcome to my digital garden.
 
-- [[Siddhartha]]
-- [[Percia Verlin]]
-- [[Criterion Collection]]
+- [[Books/index|Books]]
+- [[Film/index|Film]]
+- [[City Boy Style/index|City Boy Style]] 
