@@ -1,4 +1,7 @@
 ---
 "title:": Film
 ---
-A collection of thoughts and impressions on film.
+My collections, thoughts, ideas, and assorted crap on film. 
+
+[[Film News]]
+[[Criterion Collection]]

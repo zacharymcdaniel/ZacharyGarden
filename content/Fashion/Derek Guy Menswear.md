@@ -23,7 +23,7 @@ Would love to embroider one of my shirts like this (particularly to block the Lo
 
 Cool coat, cool glasses
 
-[[Looking for]] a raglan-sleeve Balmacaan coat
+[[Would like to buy one day]] a raglan-sleeve Balmacaan coat
 
 ![[Pasted image 20261130083511.png]]
 

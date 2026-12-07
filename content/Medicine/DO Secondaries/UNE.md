@@ -1,0 +1,18 @@
+UNE
+I am predominantly interested in rural, primary medicine. However, I came into rural care not expecting to like it. As a technician, I rode along to monthly satellite clinics in Price and Roosevelt, two rural Utah towns. On one visit, I pre-tested an older man with a severe tremor and dense cataracts. He couldn't hold still for the scans, and after half an hour we'd gotten nowhere. I steadied his head, and we worked through each measurement. It ended up taking forty minutes for what would normally take ten. My face was red with embarrassment, and I stammered out an apology. As soon as I apologized, he gave me a funny look. "I haven't seen right in over ten years," he said. "If that's all it takes to fix me, color me impressed."
+
+He had gone a decade nearly blind from something routine surgery fixes, because no doctor was close enough. We came once a month and could fit ten or twelve cataract cases, at best. Care shouldn't depend on who is visiting this month. I want to be a physician who stays, not one who just visits.
+
+That is the medicine I want to practice: care close enough to keep showing up for the individual. It is also why I am drawn to osteopathic medicine. Osteopathic medicine treats body, mind, and spirit as one patient. UNE has built its mission around rural communities and primary care. Given the chance to serve New England's rural population, I would choose to stay. 
+
+For less academic reasons, I would love to live in Maine. Far be it from me to make a decision solely on the basis of location, but my wife and I have always been drawn to living in a rural area. It is close to her family, and we love the outdoors. We started doing research on schools while on a road trip, and the first thing we did was to google what schools were in New England. Naturally, UNE COM immediately went to the top of our list.
+
+---------
+
+My mom raised me alone for much of my childhood. When my birth father left us due to drug addiction, he left us in debt; for years, my mom kept us running on food stamps and donations from our church. 
+
+I remember one day I came home from school, famished. I looked into the empty pantry. My mom saw me, and without missing a beat, jumped into problem-solving mode. "I have a snack you've never heard of," she said. She pulled out stale crackers and a block of cheddar, both donated from our local storehouse. "Crackers…" She paused for effect and I glanced up. "...and cheese!" She turned it into a song, each "...and cheese!" louder and more ridiculous than the last. I rolled my eyes and told her I wanted a real snack. She kept going. For whatever reason, I started crying, then burst out laughing at the absurdity of it all. She did the same. She never hid what we were going through. She bore it with me. To this day, crackers and cheese is our favorite snack.
+
+When I think of osteopathic medicine, I think about how my mom saw and cared for me in moments like that, that had nothing to do with prescriptions or illness. I have been the uninsured family at the clinic, and I know the appointment you put off due to cost, or the shame of calling to ask for a reduced fee. 
+
+I saw those same worries from the other side at Bingham Family Clinic, a free clinic for the uninsured. I was in the room when a man tearfully admitted he had been laid off work that week, and would no longer afford his blood pressure medication. I don't even think he had told his family yet. He needed that prescription, and he needed for someone to be there to help face that shame and guilt. That is how I understand osteopathic medicine. I hope to follow in my mom's footsteps, my perfect example of holistic care: name the hard thing honestly, and find the crackers and cheese in it.
