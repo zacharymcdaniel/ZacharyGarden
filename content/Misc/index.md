@@ -1,4 +1,4 @@
 ---
 "title:": Misc
 ---
-[[Macy Gilliam]]
+Miscellaneous. What did you expect?
